@@ -1,0 +1,160 @@
+{
+    "session_id": "session_f7b4a86c",
+    "status": "completed",
+    "latest_evaluation": {
+        "question": "What is the difference between a process and a thread?",
+        "answer": "Skipped",
+        "scores": [
+            {
+                "dimension": "Technical knowledge",
+                "score": 0,
+                "category": "Practise more",
+                "evidence": "No answer provided",
+                "improvement_hint": "Attempt the question with basic concepts."
+            },
+            {
+                "dimension": "Communication",
+                "score": 0,
+                "category": "Practise more",
+                "evidence": "No answer provided",
+                "improvement_hint": "Attempt the question with basic concepts."
+            }
+        ]
+    },
+    "all_evaluations": [
+        {
+            "question": "Explain the difference between an array and a linked list. When would you choose each?",
+            "answer": "An array stores elements in contiguous memory locations of a fixed size, whereas a linked list stores elements as individual nodes scattered across memory, where each node contains data and a pointer to the next node. Because of contiguous memory, arrays provide O(1) random access by index and better CPU cache locality, while linked lists require O(n) sequential traversal from the head. However, inserting or deleting elements in the middle of an array takes O(n) time due to element shifting, whereas a linked list performs insertion or deletion in O(1) time once the position is found, requiring only pointer updates at the cost of extra memory overhead for storing pointers. I would choose an array when the data size is known beforehand, fast index-based lookups are critical, and modifications are minimal—such as a static lookup table. I would choose a linked list when the dataset size fluctuates dynamically and frequent insertions or deletions are required without expensive memory reallocations—such as implementing a dynamic queue or undo history.",
+            "scores": [
+                {
+                    "dimension": "Technical knowledge",
+                    "score": 4,
+                    "category": "Demonstrated in this session",
+                    "evidence": "An array stores elements in contiguous memory... O(1) random access... linked list requires O(n) sequential traversal... inserting or deleting elements in the middle of an array takes O(n) time... a linked list performs insertion or deletion in O(1) time... I would choose an array when the data size is known beforehand... I would choose a linked list when the dataset size fluctuates dynamically and frequent insertions or deletions are required.",
+                    "improvement_hint": "Mention additional nuances such as amortized O(1) insertion for dynamic arrays or trade‑offs of doubly‑linked lists for bidirectional traversal."
+                },
+                {
+                    "dimension": "Communication",
+                    "score": 4,
+                    "category": "Demonstrated in this session",
+                    "evidence": "The answer is well‑structured, uses clear sentences, and separates definition, performance characteristics, and concrete use‑case examples.",
+                    "improvement_hint": "Add a brief summary or bullet‑point list to make the key differences even more scannable."
+                }
+            ]
+        },
+        {
+            "question": "What is the time complexity of binary search, and what condition must be true for it to work?",
+            "answer": "Binary search has a time complexity of O(log n) in the average and worst cases, and O(1) in the best case when the target element is located right at the middle index on the very first comparison. This logarithmic efficiency happens because the algorithm divides the remaining search space in half after each step. For binary search to work properly, two conditions must be met: first, the dataset must be sorted in ascending or descending order so the algorithm can accurately decide which half to eliminate; and second, the underlying data structure must support O(1) random access by index, such as an array, because using it on a linked list degrades performance to O(n) due to sequential traversal.",
+            "scores": [
+                {
+                    "dimension": "Technical knowledge",
+                    "score": 4,
+                    "category": "Demonstrated in this session",
+                    "evidence": "Binary search has a time complexity of O(log n) in the average and worst cases... This logarithmic efficiency happens because the algorithm divides the remaining search space in half after each step. For binary search to work properly, ... the dataset must be sorted in ascending or descending order...",
+                    "improvement_hint": "You could streamline the answer by focusing on the core requirements (O(log n) and sorted array) and omit extra details about random‑access structures unless specifically asked."
+                },
+                {
+                    "dimension": "Problem solving",
+                    "score": 4,
+                    "category": "Demonstrated in this session",
+                    "evidence": "This logarithmic efficiency happens because the algorithm divides the remaining search space in half after each step. For binary search to work properly, ... the dataset must be sorted ...",
+                    "improvement_hint": "Highlight the halving reasoning more succinctly and keep the answer concise to demonstrate clear problem‑solving communication."
+                }
+            ]
+        },
+        {
+            "question": "What is the difference between a process and a thread?",
+            "answer": "Skipped",
+            "scores": [
+                {
+                    "dimension": "Technical knowledge",
+                    "score": 0,
+                    "category": "Practise more",
+                    "evidence": "No answer provided",
+                    "improvement_hint": "Attempt the question with basic concepts."
+                },
+                {
+                    "dimension": "Communication",
+                    "score": 0,
+                    "category": "Practise more",
+                    "evidence": "No answer provided",
+                    "improvement_hint": "Attempt the question with basic concepts."
+                }
+            ]
+        }
+    ],
+    "final_roadmap": {
+        "overall_summary": "You demonstrate strong fundamentals in data structures and algorithm concepts, consistently scoring 4/4 on technical knowledge and communication for answered questions. The primary gaps are the missing response to the process vs thread question, resulting in 0/4 scores for both technical knowledge and communication in that area. Over the next 5 days, with 4 study hours each day, the plan focuses on closing this gap, reinforcing OS fundamentals, and polishing communication skills for concise, scannable answers.",
+        "top_strengths": [
+            "Technical knowledge – arrays, linked lists, binary search",
+            "Communication – clear, well‑structured explanations"
+        ],
+        "top_gaps": [
+            "Technical knowledge – process vs thread and related OS concepts",
+            "Communication – structuring answers when initially skipped"
+        ],
+        "roadmap_tasks": [
+            {
+                "time_block": "Day 1 - Morning (2 hrs)",
+                "priority_topic": "Technical knowledge – process vs thread",
+                "action_item": "Study core OS concepts: process lifecycle, thread characteristics, differences in memory, scheduling, and use‑cases.",
+                "reason": "0/4 score indicates no demonstrated understanding; foundational for system‑design and concurrency questions."
+            },
+            {
+                "time_block": "Day 1 - Afternoon (2 hrs)",
+                "priority_topic": "Communication – answer structuring",
+                "action_item": "Write and record a 2‑minute answer to the process vs thread question, then review for completeness and clarity.",
+                "reason": "Practice turning knowledge into a concise, scannable response; addresses 0/4 communication gap."
+            },
+            {
+                "time_block": "Day 2 - Morning (2 hrs)",
+                "priority_topic": "Technical knowledge – concurrency basics",
+                "action_item": "Practice coding problems involving concurrency primitives (e.g., producer‑consumer, mutex, semaphore) on LeetCode/InterviewBit.",
+                "reason": "Build depth beyond the single missed question; reinforces OS concepts and prepares for follow‑up interview problems."
+            },
+            {
+                "time_block": "Day 2 - Afternoon (2 hrs)",
+                "priority_topic": "Communication – concise summarization",
+                "action_item": "Create bullet‑point cheat sheet summarizing process vs thread differences, typical interview phrasing, and example scenarios.",
+                "reason": "Transforms detailed knowledge into quick‑reference format; improves answer scan‑ability."
+            },
+            {
+                "time_block": "Day 3 - Morning (2 hrs)",
+                "priority_topic": "Technical knowledge – system design integration",
+                "action_item": "Review system‑design fundamentals (client‑server model, load balancing, scaling) and map them to process/thread choices.",
+                "reason": "Leverages existing strengths while linking OS concepts to higher‑level design questions."
+            },
+            {
+                "time_block": "Day 3 - Afternoon (2 hrs)",
+                "priority_topic": "Integrated practice",
+                "action_item": "Conduct a timed mock interview covering: (a) process vs thread, (b) a concurrency coding problem, (c) a system‑design prompt. Record and self‑evaluate using the rubric (technical knowledge, communication).",
+                "reason": "Simulates real interview conditions; identifies any lingering gaps."
+            },
+            {
+                "time_block": "Day 4 - Morning (2 hrs)",
+                "priority_topic": "Communication – scannable formatting",
+                "action_item": "Refine communication style: add brief summary sentences and bullet‑point lists to all previous answers (array vs linked list, binary search, process vs thread).",
+                "reason": "Builds on existing high scores to ensure consistency across topics."
+            },
+            {
+                "time_block": "Day 4 - Afternoon (2 hrs)",
+                "priority_topic": "Technical knowledge – breadth reinforcement",
+                "action_item": "Review common Google interview topics (hash tables, trees, sorting, concurrency) using flashcards; focus on any low‑confidence items.",
+                "reason": "Ensures no other hidden gaps and maximizes overall readiness."
+            },
+            {
+                "time_block": "Day 5 - Morning (2 hrs)",
+                "priority_topic": "Integrated readiness",
+                "action_item": "Final full‑length mock interview (90 mins) covering data structures, algorithms, OS, and system design. Follow with a debrief to note any remaining weak spots.",
+                "reason": "Validates that gaps are closed and strengths are solidified before the company visit."
+            },
+            {
+                "time_block": "Day 5 - Afternoon (2 hrs)",
+                "priority_topic": "Performance readiness",
+                "action_item": "Relaxation & mental reset: light review of cheat sheets, deep‑breathing exercises, and confidence visualization.",
+                "reason": "Ensures mental sharpness and reduces anxiety for the interview day."
+            }
+        ],
+        "disclaimer": "Note: This is a practice readiness aid, not an IQ diagnosis or hiring prediction."
+    }
+}

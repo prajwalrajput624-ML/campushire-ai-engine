@@ -1,0 +1,102 @@
+[
+    {
+        "id": "Q1",
+        "type": "Technical",
+        "question": "Explain the difference between an array and a linked list. When would you choose each?",
+        "dimensions": [
+            "Technical knowledge",
+            "Communication"
+        ],
+        "rubric": "4: Explains contiguous vs node memory, O(1) vs O(n) access, insertion/deletion trade-offs, and clear use-cases. 2: Basic definition only. 0: Incorrect."
+    },
+    {
+        "id": "Q2",
+        "type": "Technical",
+        "question": "What is the time complexity of binary search, and what condition must be true for it to work?",
+        "dimensions": [
+            "Technical knowledge",
+            "Problem solving"
+        ],
+        "rubric": "4: States O(log n) time complexity, explains halving search space, and specifies the array must be sorted. 2: Mentions O(log n) or sorted condition only. 0: Incorrect."
+    },
+    {
+        "id": "Q3",
+        "type": "Technical",
+        "question": "What is the difference between a process and a thread?",
+        "dimensions": [
+            "Technical knowledge",
+            "Communication"
+        ],
+        "rubric": "4: Explains independent memory space vs shared memory, context switching overhead, and concurrency use-cases. 2: Basic definition only. 0: Incorrect."
+    },
+    {
+        "id": "Q4",
+        "type": "Technical",
+        "question": "Explain how a Hash Map (or Dictionary) works internally and how collisions are handled.",
+        "dimensions": [
+            "Technical knowledge",
+            "Role readiness"
+        ],
+        "rubric": "4: Explains hash function, key-value buckets, O(1) average lookup, and collision resolution (chaining/open addressing). 2: Explains key-value storage only. 0: Incorrect."
+    },
+    {
+        "id": "Q5",
+        "type": "Problem Solving",
+        "question": "How would you find the first non-repeating character in a string? Explain your approach and time complexity.",
+        "dimensions": [
+            "Problem solving",
+            "Technical knowledge"
+        ],
+        "rubric": "4: Proposes frequency map/hash table in two passes with O(n) time and O(1)/O(k) space, handles edge cases (empty string). 2: Proposes O(n^2) nested loop approach. 0: No valid approach."
+    },
+    {
+        "id": "Q6",
+        "type": "Problem Solving",
+        "question": "How would you debug a program that passes small tests but fails on large inputs?",
+        "dimensions": [
+            "Problem solving",
+            "Role readiness"
+        ],
+        "rubric": "4: Mentions time/space complexity limits (TLE/MLE), integer overflow, memory leaks, and profiling large edge cases. 2: Mentions checking loops or print statements. 0: Vague answer."
+    },
+    {
+        "id": "Q7",
+        "type": "Problem Solving",
+        "question": "Suppose an API endpoint suddenly becomes very slow in production. What steps would you take to investigate?",
+        "dimensions": [
+            "Problem solving",
+            "Role readiness"
+        ],
+        "rubric": "4: Structured debugging: checks logs/metrics, database slow queries, network latency, recent deployments, and caching. 2: Mentions restarting server or checking code. 0: Unstructured guess."
+    },
+    {
+        "id": "Q8",
+        "type": "Behavioral",
+        "question": "Describe a time you received difficult feedback. What did you change afterward?",
+        "dimensions": [
+            "Behavioral responses",
+            "Communication"
+        ],
+        "rubric": "4: Uses clear STAR format (Situation, Task, Action, Result) showing openness to feedback and concrete improvement. 2: General story without measurable action. 0: Defensive or no example."
+    },
+    {
+        "id": "Q9",
+        "type": "Behavioral",
+        "question": "A teammate disagrees with your technical approach during a project. How would you resolve the disagreement?",
+        "dimensions": [
+            "Behavioral responses",
+            "Communication"
+        ],
+        "rubric": "4: Focuses on objective pros/cons, listens actively, tests/benchmarks options, and aligns on team goals. 2: Mentions compromising without technical reasoning. 0: Escalates immediately or ignores teammate."
+    },
+    {
+        "id": "Q10",
+        "type": "Behavioral",
+        "question": "Tell me about a project or bug where you had to learn a new tool or technology quickly.",
+        "dimensions": [
+            "Behavioral responses",
+            "Role readiness"
+        ],
+        "rubric": "4: Explains specific learning strategy (docs, small prototype), how it solved the problem, and final outcome. 2: Mentions watching tutorials generally. 0: No relevant example."
+    }
+]
